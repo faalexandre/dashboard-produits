@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+body {
+	color: white;
+	box-sizing: border-box;
+	margin: 0px;
+	font-family: 'Dank Mono', Arial, Helvetica, sans-serif;
+}
